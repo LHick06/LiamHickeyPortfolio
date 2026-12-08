@@ -1,10 +1,12 @@
 ---
 layout: project
-title: Radio CAD Rendering
-description: Advanced CAD Project
+title: Air Conditioning Refrigerant Conversion 
+description:  Thermodynamic analysis and redesign of an automotive air conditioning system using R-1234yf refrigerant.
 technologies:
-  - Autodesk Fusion
-featured: false   # change to true to always show this project on your home page
+  - Engineering Thermodynamics
+  - Microsoft Excel
+  - Thermodynamic Property tables
+featured: true   # change to true to always show this project on your home page
 image: /assets/images/radio-machine-cad.jpg
 imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tubes and a tuning coil mounted above the dial and speaker grilles
 ---
